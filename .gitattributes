@@ -1,0 +1,3 @@
+# Keep Dominions mod sources and accompanying text in Unix format.
+*.dm text eol=lf
+mods/**/*.txt text eol=lf
